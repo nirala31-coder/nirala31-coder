@@ -143,7 +143,7 @@
 
 <p align="center">
 
-<a href="www.linkedin.com/in/nirala-gupta-07bb2a346">
+<a href="https://www.linkedin.com/in/nirala-gupta-07bb2a346?utm_source=share_via&utm_content=profile&utm_medium=member_android">
 <img src="https://skillicons.dev/icons?i=linkedin"/>
 </a>
 
