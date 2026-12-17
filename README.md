@@ -31,7 +31,8 @@
 
 🚀 My goal is to become a Software Engineer and contribute to impactful real-world projects.
 
-📫 Reach me at **niralagupta@gmail.com**
+📫 Reach me at **niralagupta31
+@gmail.com**
 
 ⚡ Fun Fact: **I believe consistency beats talent.**
 
