@@ -3,23 +3,25 @@
 <h3 align="center">🚀 Computer Science & Information Technology (CS-IT) Student from Bhopal, India</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=28&duration=3500&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=Computer+Science+%26+Information+Technology+(CS-IT)+Student;Frontend+Developer;C%2FC%2B%2B+Programmer;Passionate+Problem+Solver;Always+Learning+New+Technologies;Future+Software+Engineer+🚀" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3500&pause=1000&color=0284C7&center=true&vCenter=true&width=700&lines=CS-IT+Student+at+SISTec%2C+Bhopal;Frontend+Developer;C%2FC%2B%2B+Programmer;Passionate+Problem+Solver;Future+Software+Engineer+🚀" alt="Typing SVG" />
 </p>
 
 ---
 
 # 💫 About Me
 
-<img align="right" alt="Coding" width="350" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif">
+<img align="right" alt="Coding" width="260" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif">
 
 Motivated **B.Tech Computer Science & Information Technology (CS-IT)** student with a strong foundation in **C/C++ programming** and **frontend development**. Experienced in teamwork, event coordination, and technical collaboration through active roles in college committees.
 
-- 🎓 **Education:** B.Tech in Computer Science & Information Technology (CS-IT) — **CGPA: 7.71**
-- 🏫 **College:** Sagar Institute of Science & Technology (SISTec), Bhopal *(August 2024 – Present)*
+- 🎓 **Education:** B.Tech in CS-IT — **CGPA: 7.71**
+- 🏫 **College:** Sagar Institute of Science & Technology (SISTec), Bhopal *(Aug 2024 – Present)*
 - 💻 **Focus:** Frontend Development, Software Development & Problem Solving
-- 🚀 **Goal:** Apply technical knowledge to real-world projects and grow as a Software Engineer
-- 📫 **Reach me at:** [niralagupta@gmail.com](mailto:niralagupta@gmail.com)
+- 🚀 **Goal:** Build impactful real-world projects and grow as a Software Engineer
+- 📫 **Email:** [niralagupta@gmail.com](mailto:niralagupta@gmail.com)
 - ⚡ **Fun Fact:** *I believe consistency beats talent.*
+
+<br clear="right"/>
 
 ---
 
@@ -78,24 +80,16 @@ Motivated **B.Tech Computer Science & Information Technology (CS-IT)** student w
 # 📊 GitHub Analytics
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=nirala31-coder&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nirala31-coder&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=nirala31-coder&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_USERNAME&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&row=1&column=6&no-frame=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nirala31-coder&theme=tokyo-night&hide_border=true" />
 </p>
 
 ---
@@ -113,20 +107,10 @@ Motivated **B.Tech Computer Science & Information Technology (CS-IT)** student w
 
 ---
 
-# 💡 Quote
-
 <div align="center">
 
 ### ✨ *"Code. Learn. Build. Repeat."*
 
+#### ⭐ Thanks for visiting my profile! If you like my work, consider giving a ⭐ to my repositories.
+
 </div>
-
----
-
-<p align="center">
-
-### ⭐ Thanks for visiting my profile!
-
-If you like my work, consider giving a ⭐ to my repositories.
-
-</p>
