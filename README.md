@@ -18,7 +18,7 @@ Motivated **B.Tech Computer Science & Information Technology (CS-IT)** student w
 - 🏫 **College:** Sagar Institute of Science & Technology (SISTec), Bhopal *(Aug 2024 – Present)*
 - 💻 **Focus:** Frontend Development, Software Development & Problem Solving
 - 🚀 **Goal:** Build impactful real-world projects and grow as a Software Engineer
-- 📫 **Email:** [niralagupta@gmail.com](mailto:niralagupta@gmail.com)
+- 📫 **Email:** [niralagupta31@gmail.com](mailto:niralagupta31@gmail.com)
 - ⚡ **Fun Fact:** *I believe consistency beats talent.*
 
 <br clear="right"/>
